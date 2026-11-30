@@ -79,14 +79,14 @@ Motto: *"Build, Break, Learn, Repeat"* — karena setiap error itu pelajaran ber
 
 <div align="center">
 
-| | Proyek | Deskripsi |
-|:-:|:--|:--|
-| <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="22"> | [**Baileys**](https://github.com/ZavedyaID/baileys) | Library WhatsApp multi-device · [npm](https://www.npmjs.com/package/@zavedyaid/baileys) |
-| <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="22"> | [**Portfolio**](https://zavedya.id) | Website personal — TypeScript + Supabase |
-| <img src="https://cdn.simpleicons.org/postman/FF6C37" height="22"> | [**REST API**](https://api.zavedya.id) | API buat bot WhatsApp |
-| <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="22"> | [**CDN Uploader**](https://cdn.zavedya.id) | Layanan upload &amp; hosting file |
-| <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" height="22"> | [**Savetok**](https://savetok.my.id) | Download video TikTok |
-| <img src="https://cdn.simpleicons.org/code/38BDF8" height="22"> | [**Snippet**](https://snippet.zavedya.id) | Kumpulan code / scrape |
+| Proyek | Deskripsi |
+|:--|:--|
+| <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="18"/> [**Baileys**](https://github.com/ZavedyaID/baileys) | Library WhatsApp multi-device · [npm](https://www.npmjs.com/package/@zavedyaid/baileys) |
+| <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="18"/> [**Portfolio**](https://zavedya.id) | Website personal — TypeScript + Supabase |
+| <img src="https://cdn.simpleicons.org/postman/FF6C37" height="18"/> [**REST API**](https://api.zavedya.id) | API buat bot WhatsApp |
+| <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="18"/> [**CDN Uploader**](https://cdn.zavedya.id) | Layanan upload &amp; hosting file |
+| <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" height="18"/> [**Savetok**](https://savetok.my.id) | Download video TikTok |
+| <img src="https://cdn.simpleicons.org/json/38BDF8" height="18"/> [**Snippet**](https://snippet.zavedya.id) | Kumpulan code / scrape |
 
 </div>
 
