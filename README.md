@@ -16,10 +16,8 @@
   <br><br>
 </div>
 
-<!-- Layout: Teks Kiri | Foto Kanan -->
-<table width="100%" align="center" style="border:none; max-width:1000px; margin:0 auto;">
-<tr>
-<td width="55%" valign="top" style="border:none; padding-right:24px;">
+<!-- Layout: Teks -->
+<div align="left" style="max-width:900px; margin:0 auto; padding:0 16px;">
 
 ## 👋 Halo Cuy!
 
@@ -49,18 +47,7 @@ Motto: *"Build, Break, Learn, Repeat"* – karena setiap error itu pelajaran ber
 <img src="https://cdn.simpleicons.org/git/F05032" height="20" style="vertical-align:middle;"> Git &nbsp;
 <img src="https://cdn.simpleicons.org/figma/F24E1E" height="20" style="vertical-align:middle;"> Figma
 
-</td>
-<td width="45%" valign="middle" align="center" style="border:none;">
-
-<!-- FOTO MUKA - ganti src dengan foto asli kamu -->
-<img src="https://cdnzavedya.vercel.app/file/3ch2e.png"
-     alt="Foto ZavedyaID"
-     style="border-radius:50%; object-fit:cover; border:4px solid #38BDF8; box-shadow:0 0 30px rgba(56,189,248,0.3);">
-<br>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
